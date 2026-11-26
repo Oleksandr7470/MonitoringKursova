@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Info",
+        "description": "Інформаційна подія"
+    },
+    {
+        "name": "Warning",
+        "description": "Попередження"
+    },
+    {
+        "name": "Error",
+        "description": "Помилка"
+    },
+    {
+        "name": "Critical",
+        "description": "Критична помилка"
+    },
+    {
+        "name": "Custom",
+        "description": "Користувацька подія"
+    }
+]

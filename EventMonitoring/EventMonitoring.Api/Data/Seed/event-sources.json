@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Web Server 1",
+        "description": "Основний вебсервер",
+        "sourceType": "Server",
+        "isActive": true
+    },
+    {
+        "name": "IoT Temperature Sensor",
+        "description": "Датчик температури",
+        "sourceType": "IoT",
+        "isActive": true
+    },
+    {
+        "name": "Payment Service",
+        "description": "Сервіс платежів",
+        "sourceType": "Microservice",
+        "isActive": true
+    }
+]

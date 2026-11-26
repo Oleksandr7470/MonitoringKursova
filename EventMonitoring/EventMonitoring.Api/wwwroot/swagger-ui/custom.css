@@ -1,0 +1,30 @@
+﻿/* Світлий фон та рамка для блоків коду, curl та відповідей */
+.swagger-ui pre.microlight,
+.swagger-ui .highlight-code pre,
+.swagger-ui .opblock-body pre {
+    background-color: #f6f8fa !important;
+    color: #24292e !important;
+    border: 1px solid #d0d7de !important;
+    border-radius: 6px !important;
+}
+
+    /* Адаптація кольорів підсвічування JSON під світлий фон */
+    .swagger-ui pre.microlight span[style*="color: rgb(162, 252, 162)"],
+    .swagger-ui pre.microlight span[style*="color:#a2fca2"] {
+        color: #0550ae !important; /* Рядки (strings) - синій */
+    }
+
+    .swagger-ui pre.microlight span[style*="color: rgb(211, 99, 99)"],
+    .swagger-ui pre.microlight span[style*="color:#d36363"] {
+        color: #116329 !important; /* Числа (numbers) - зелений */
+    }
+
+    .swagger-ui pre.microlight span[style*="color: rgb(252, 194, 140)"],
+    .swagger-ui pre.microlight span[style*="color:#fcc28c"] {
+        color: #953800 !important; /* Boolean / null - помаранчево-коричневий */
+    }
+
+    /* Звичайний текст та дужки */
+    .swagger-ui pre.microlight span {
+        color: #24292e !important;
+    }

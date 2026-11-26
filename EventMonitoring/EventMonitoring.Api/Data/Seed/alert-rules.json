@@ -1,0 +1,22 @@
+[
+    {
+        "name": "High CPU usage",
+        "sourceName": "Web Server 1",
+        "metricName": "cpu_usage",
+        "operator": ">",
+        "threshold": 85,
+        "timeWindowMinutes": 5,
+        "severity": 3,
+        "isActive": true
+    },
+    {
+        "name": "High temperature",
+        "sourceName": "IoT Temperature Sensor",
+        "metricName": "temperature",
+        "operator": ">",
+        "threshold": 35,
+        "timeWindowMinutes": 5,
+        "severity": 3,
+        "isActive": true
+    }
+]
